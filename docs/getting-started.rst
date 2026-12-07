@@ -26,7 +26,7 @@ perform a developer installation:
 
 .. code-block:: bash
 
-  git clone https://github.com/nengo/keras-lmu
+  git clone https://github.com/abr/keras-lmu
   pip install -e ./keras-lmu
 
 Installing TensorFlow

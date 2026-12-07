@@ -67,7 +67,7 @@ autoautosummary_change_modules = {
 
 # -- nengo_sphinx_theme.ext.sourcelinks
 sourcelinks_module = "keras_lmu"
-sourcelinks_url = "https://github.com/nengo/keras-lmu"
+sourcelinks_url = "https://github.com/abr/keras-lmu"
 
 # -- sphinx
 nitpicky = True

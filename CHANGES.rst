@@ -40,7 +40,7 @@ Release history
   when ``hidden_cell=None`` and ``input_to_hidden=True``; in that scenario it is
   required in order to accurately set ``LMUCell.output_size``. (`#56`_)
 
-.. _#56: https://github.com/nengo/keras-lmu/pull/56
+.. _#56: https://github.com/abr/keras-lmu/pull/56
 
 0.7.0 (July 20, 2023)
 =====================
@@ -52,7 +52,7 @@ Release history
 - Minimum supported Python version is now 3.8 (3.7 reached end of life in June 2023).
   (`#54`_)
 
-.. _#54: https://github.com/nengo/keras-lmu/pull/54
+.. _#54: https://github.com/abr/keras-lmu/pull/54
 
 0.6.0 (May 5, 2023)
 ===================
@@ -73,7 +73,7 @@ Release history
 
 - Fixed errors when setting non-default dtype on LMU layers. (`#52`_)
 
-.. _#52: https://github.com/nengo/keras-lmu/pull/52
+.. _#52: https://github.com/abr/keras-lmu/pull/52
 
 0.5.0 (January 26, 2023)
 ========================
@@ -85,7 +85,7 @@ Release history
 - Layers are registered with the Keras serialization system (no longer need to
   be passed as ``custom_objects``). (`#49`_)
 
-.. _#49: https://github.com/nengo/keras-lmu/pull/49
+.. _#49: https://github.com/abr/keras-lmu/pull/49
 
 0.4.2 (May 17, 2022)
 ====================
@@ -96,7 +96,7 @@ Release history
 
 - Added support for TensorFlow 2.9. (`#48`_)
 
-.. _#48: https://github.com/nengo/keras-lmu/pull/48
+.. _#48: https://github.com/abr/keras-lmu/pull/48
 
 0.4.1 (February 10, 2022)
 =========================
@@ -109,8 +109,8 @@ Release history
 - Allow for optional bias on the memory component with the ``use_bias`` flag. (`#44`_)
 - Added regularizer support for kernel, recurrent kernel, and bias. (`#44`_)
 
-.. _#44: https://github.com/nengo/keras-lmu/pull/44
-.. _#46: https://github.com/nengo/keras-lmu/pull/46
+.. _#44: https://github.com/abr/keras-lmu/pull/44
+.. _#46: https://github.com/abr/keras-lmu/pull/46
 
 0.4.0 (August 16, 2021)
 =======================
@@ -147,9 +147,9 @@ Release history
 
 - Fixed dropout support in TensorFlow 2.6. (`#42`_)
 
-.. _#40: https://github.com/nengo/keras-lmu/pull/40
-.. _#41: https://github.com/nengo/keras-lmu/pull/41
-.. _#42: https://github.com/nengo/keras-lmu/pull/42
+.. _#40: https://github.com/abr/keras-lmu/pull/40
+.. _#41: https://github.com/abr/keras-lmu/pull/41
+.. _#42: https://github.com/abr/keras-lmu/pull/42
 
 0.3.1 (November 16, 2020)
 =========================
@@ -165,9 +165,9 @@ Release history
 - Fixed a bug where dropout mask was not being reset properly in the hidden cell.
   (`#29`_)
 
-.. _#26: https://github.com/nengo/keras-lmu/pull/26
-.. _#28: https://github.com/nengo/keras-lmu/pull/28
-.. _#29: https://github.com/nengo/keras-lmu/pull/29
+.. _#26: https://github.com/abr/keras-lmu/pull/26
+.. _#28: https://github.com/abr/keras-lmu/pull/28
+.. _#29: https://github.com/abr/keras-lmu/pull/29
 
 
 0.3.0 (November 6, 2020)

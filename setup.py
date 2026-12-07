@@ -53,7 +53,7 @@ setup(
     author="Applied Brain Research",
     author_email="sales@appliedbrainresearch.com",
     packages=find_packages(),
-    url="https://www.nengo.ai/keras-lmu",
+    url="https://github.com/abr/keras-lmu",
     include_package_data=False,
     license="Proprietary",
     description="Keras implementation of Legendre Memory Units",

@@ -4,6 +4,6 @@
 KerasLMU contributors
 *********************
 
-See https://github.com/nengo/keras-lmu/graphs/contributors
+See https://github.com/abr/keras-lmu/graphs/contributors
 for a list of the people who have committed to KerasLMU.
 Thank you for your contributions!

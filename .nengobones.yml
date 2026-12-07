@@ -1,6 +1,6 @@
 project_name: KerasLMU
 pkg_name: keras_lmu
-repo_name: nengo/keras-lmu
+repo_name: abr/keras-lmu
 description: Keras implementation of Legendre Memory Units
 main_branch: main
 
@@ -14,6 +14,7 @@ manifest_in: {}
 
 setup_py:
   author_email: sales@appliedbrainresearch.com
+  url: https://github.com/abr/keras-lmu
   install_req:
     - packaging>=20.9
     - scipy>=1.0.0
