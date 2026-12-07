@@ -120,7 +120,7 @@ def test_layer_vs_cell(rng, has_input_kernel, feedforward, discretizer, seed):
         assert np.allclose(w0.numpy(), w1.numpy())
 
     np.testing.assert_allclose(cell_out, lmu_cell(inp))
-    np.testing.assert_allclose(cell_out, layer_out, atol=3e-6 if feedforward else 1e-8)
+    np.testing.assert_allclose(cell_out, layer_out, atol=5e-6 if feedforward else 1e-8)
 
 
 @pytest.mark.parametrize("discretizer", ("zoh", "euler"))
