@@ -1,0 +1,5 @@
+{% extends "templates/docs.sh.template" %}
+
+{% block after_script %}
+    :
+{% endblock %}
