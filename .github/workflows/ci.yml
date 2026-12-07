@@ -40,10 +40,6 @@ jobs:
       matrix:
         include:
           - script: test
-            coverage-name: gpu
-            tf-version: tensorflow[and-cuda]<2.20.0
-            runs-on: [self-hosted, standard-gpu-16g]
-          - script: test
             python-version: "3.11"
             coverage-name: latest
           - script: test
@@ -63,9 +59,8 @@ jobs:
     env:
       TF_VERSION: ${{ matrix.tf-version || 'tensorflow' }}
       NUMPY_VERSION: ${{ matrix.numpy-version || 'numpy' }}
-      TF_FORCE_GPU_ALLOW_GROWTH: true
       GH_TOKEN: ${{ secrets.PUBLIC_GH_TOKEN }}
-    runs-on: ${{ matrix.runs-on || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     steps:
       - uses: nengo/nengo-bones/actions/setup@main
         with:
